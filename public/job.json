@@ -1,0 +1,86 @@
+[
+  {
+    "id": 1,
+    "jobName": "Software Engineer",
+    "jobQuantity": 5,
+    "salary": 60000,
+    "icon": "https://cdn.jsdelivr.net/npm/lucide-static/icons/code.svg"
+  },
+  {
+    "id": 2,
+    "jobName": "Frontend Developer",
+    "jobQuantity": 4,
+    "salary": 55000,
+    "icon": "https://cdn.jsdelivr.net/npm/lucide-static/icons/layout.svg"
+  },
+  {
+    "id": 3,
+    "jobName": "Backend Developer",
+    "jobQuantity": 3,
+    "salary": 58000,
+    "icon": "https://cdn.jsdelivr.net/npm/lucide-static/icons/server.svg"
+  },
+  {
+    "id": 4,
+    "jobName": "UI/UX Designer",
+    "jobQuantity": 2,
+    "salary": 45000,
+    "icon": "https://cdn.jsdelivr.net/npm/lucide-static/icons/pen-tool.svg"
+  },
+  {
+    "id": 5,
+    "jobName": "Digital Marketer",
+    "jobQuantity": 6,
+    "salary": 40000,
+    "icon": "https://cdn.jsdelivr.net/npm/lucide-static/icons/megaphone.svg"
+  },
+  {
+    "id": 6,
+    "jobName": "Data Analyst",
+    "jobQuantity": 3,
+    "salary": 52000,
+    "icon": "https://cdn.jsdelivr.net/npm/lucide-static/icons/bar-chart-3.svg"
+  },
+  {
+    "id": 7,
+    "jobName": "Cyber Security Specialist",
+    "jobQuantity": 2,
+    "salary": 65000,
+    "icon": "https://cdn.jsdelivr.net/npm/lucide-static/icons/shield.svg"
+  },
+  {
+    "id": 8,
+    "jobName": "Mobile App Developer",
+    "jobQuantity": 4,
+    "salary": 57000,
+    "icon": "https://cdn.jsdelivr.net/npm/lucide-static/icons/smartphone.svg"
+  },
+  {
+    "id": 9,
+    "jobName": "DevOps Engineer",
+    "jobQuantity": 2,
+    "salary": 68000,
+    "icon": "https://cdn.jsdelivr.net/npm/lucide-static/icons/settings.svg"
+  },
+  {
+    "id": 10,
+    "jobName": "System Administrator",
+    "jobQuantity": 3,
+    "salary": 50000,
+    "icon": "https://cdn.jsdelivr.net/npm/lucide-static/icons/database.svg"
+  },
+  {
+    "id": 11,
+    "jobName": "Network Engineer",
+    "jobQuantity": 3,
+    "salary": 49000,
+    "icon": "https://cdn.jsdelivr.net/npm/lucide-static/icons/wifi.svg"
+  },
+  {
+    "id": 12,
+    "jobName": "Project Manager",
+    "jobQuantity": 1,
+    "salary": 70000,
+    "icon": "https://cdn.jsdelivr.net/npm/lucide-static/icons/briefcase.svg"
+  }
+]
